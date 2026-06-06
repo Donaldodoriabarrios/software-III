@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap');
+
+:root {
+  --bg-1: #f2f7ff;
+  --bg-2: #d9e8ff;
+  --surface: rgba(255, 255, 255, 0.92);
+  --surface-strong: #ffffff;
+  --surface-soft: rgba(241, 247, 255, 0.92);
+  --primary: #1f4e8c;
+  --primary-strong: #173b6b;
+  --accent: #12b0a8;
+  --accent-strong: #0d9089;
+  --warning: #f59e0b;
+  --primary-ring: rgba(31, 78, 140, 0.2);
+  --text-main: #1e2a3b;
+  --text-muted: #3b4a5f;
+  --text-soft: #6b7280;
+  --border: rgba(31, 78, 140, 0.16);
+  --error: #ef4444;
+  --success: #22c55e;
+  --shadow-lg: 0 14px 35px rgba(17, 24, 39, 0.08);
+  --radius-lg: 16px;
+  --radius-md: 10px;
+  --radius-sm: 8px;
+}
+
+:root[data-theme='light'] {
+  --bg-1: #f2f7ff;
+  --bg-2: #d9e8ff;
+  --surface: rgba(255, 255, 255, 0.92);
+  --surface-strong: #ffffff;
+  --surface-soft: rgba(241, 247, 255, 0.92);
+  --primary: #1f4e8c;
+  --primary-strong: #173b6b;
+  --accent: #12b0a8;
+  --accent-strong: #0d9089;
+  --warning: #f59e0b;
+  --primary-ring: rgba(31, 78, 140, 0.2);
+  --text-main: #1e2a3b;
+  --text-muted: #3b4a5f;
+  --text-soft: #6b7280;
+  --border: rgba(31, 78, 140, 0.16);
+  --error: #dc2626;
+  --success: #16a34a;
+  --shadow-lg: 0 14px 35px rgba(17, 24, 39, 0.08);
+}
+
+:root[data-theme='dark'] {
+  --bg-1: #0b1a32;
+  --bg-2: #071125;
+  --surface: rgba(11, 26, 50, 0.86);
+  --surface-strong: #122544;
+  --surface-soft: rgba(18, 37, 68, 0.62);
+  --primary: #69a7ff;
+  --primary-strong: #4e8fe8;
+  --accent: #22d3c6;
+  --accent-strong: #15b8ab;
+  --warning: #fbbf24;
+  --primary-ring: rgba(105, 167, 255, 0.28);
+  --text-main: #e7eefc;
+  --text-muted: #b5c3dd;
+  --text-soft: #94a3b8;
+  --border: rgba(105, 167, 255, 0.2);
+  --shadow-lg: 0 18px 42px rgba(2, 6, 23, 0.45);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background:
+    radial-gradient(circle at top right, color-mix(in srgb, var(--accent) 14%, transparent) 0%, transparent 40%),
+    radial-gradient(circle at top, var(--bg-2) 0%, var(--bg-1) 58%);
+  background-attachment: fixed;
+  color: var(--text-main);
+  font-family: 'JetBrains Mono', monospace;
+  min-height: 100vh;
+  transition: background 0.35s ease, color 0.35s ease;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: var(--primary-ring);
+  color: var(--text-main);
+}
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--bg-2); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--primary); }
